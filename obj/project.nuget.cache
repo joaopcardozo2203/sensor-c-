@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/3/KozESrE0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\447883624\\Documents\\DIA 01-06\\DIA 01-06.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\447883624\\.nuget\\packages\\mqttnet\\5.1.0.1559\\mqttnet.5.1.0.1559.nupkg.sha512"
+  ],
+  "logs": []
+}

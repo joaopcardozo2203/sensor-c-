@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento IoT</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard IoT</h1>
+        <p>Monitoramento em Tempo Real</p>
+    </header>
+
+    <main class="container">
+
+        <div class="card">
+            <h2>🌡️ Temperatura</h2>
+            <p id="temperatura">-- °C</p>
+        </div>
+
+        <div class="card">
+            <h2>📏 Proximidade</h2>
+            <p id="proximidade">-- cm</p>
+        </div>
+
+        <div class="card">
+            <h2>🔊 Sonoridade</h2>
+            <p id="sonoridade">-- dB</p>
+        </div>
+
+    </main>
+
+    <script>
+
+        const client = mqtt.connect(
+            'ws://broker.hivemq.com:8000/mqtt'
+        );
+
+        client.on('connect', () => {
+
+            console.log('Conectado ao HiveMQ');
+
+            client.subscribe('escola/sensores/#');
+        });
+
+        client.on('message', (topic, message) => {
+
+            const dado = JSON.parse(message.toString());
+
+            switch (dado.sensor) {
+
+                case 'Temperatura':
+                    document.getElementById('temperatura').innerText =
+                        dado.valor + ' °C';
+                    break;
+
+                case 'Proximidade':
+                    document.getElementById('proximidade').innerText =
+                        dado.valor + ' cm';
+                    break;
+
+                case 'Sonoridade':
+                    document.getElementById('sonoridade').innerText =
+                        dado.valor + ' dB';
+                    break;
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

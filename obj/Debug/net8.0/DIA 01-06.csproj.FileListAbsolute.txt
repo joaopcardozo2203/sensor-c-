@@ -1,0 +1,17 @@
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\DIA 01-06.exe
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\DIA 01-06.deps.json
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\DIA 01-06.runtimeconfig.json
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\DIA 01-06.dll
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\DIA 01-06.pdb
+C:\Users\447883624\Documents\DIA 01-06\bin\Debug\net8.0\MQTTnet.dll
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.csproj.AssemblyReference.cache
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.AssemblyInfoInputs.cache
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.AssemblyInfo.cs
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.csproj.CoreCompileInputs.cache
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.csproj.Up2Date
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.dll
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\refint\DIA 01-06.dll
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.pdb
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\DIA 01-06.genruntimeconfig.cache
+C:\Users\447883624\Documents\DIA 01-06\obj\Debug\net8.0\ref\DIA 01-06.dll
